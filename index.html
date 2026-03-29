@@ -1,0 +1,992 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bomboniere Personalizzate in Italia — Analisi del Mercato | Amimì Milano</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap');
+
+  :root {
+    --amimi-dark: #2D2226;
+    --amimi-rose: #8B5E6B;
+    --amimi-accent: #C4956A;
+    --amimi-warm: #8E6B47;
+    --amimi-light: #F8F5F0;
+    --amimi-cream: #FAF8F5;
+    --text-primary: #2C3E50;
+    --text-secondary: #5A6674;
+    --text-muted: #8A939E;
+    --border: #E8E2DA;
+    --card-shadow: 0 2px 12px rgba(45, 34, 38, 0.06);
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    color: var(--text-primary);
+    background: var(--amimi-cream);
+    line-height: 1.7;
+    font-size: 16px;
+  }
+
+  /* Header */
+  .hero {
+    background: linear-gradient(135deg, var(--amimi-dark) 0%, #4A3640 100%);
+    color: white;
+    padding: 80px 40px 60px;
+    text-align: center;
+  }
+  .hero-label {
+    font-size: 13px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: var(--amimi-accent);
+    margin-bottom: 16px;
+    font-weight: 500;
+  }
+  .hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(28px, 4vw, 44px);
+    font-weight: 600;
+    line-height: 1.25;
+    margin-bottom: 16px;
+    max-width: 700px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+  .hero-sub {
+    font-size: 16px;
+    color: rgba(255,255,255,0.65);
+    font-weight: 300;
+  }
+
+  /* Navigation */
+  .toc {
+    background: white;
+    border-bottom: 1px solid var(--border);
+    padding: 20px 40px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    overflow-x: auto;
+    white-space: nowrap;
+  }
+  .toc-inner {
+    max-width: 900px;
+    margin: 0 auto;
+    display: flex;
+    gap: 24px;
+    align-items: center;
+  }
+  .toc a {
+    font-size: 13px;
+    color: var(--text-muted);
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.2s;
+    flex-shrink: 0;
+  }
+  .toc a:hover { color: var(--amimi-rose); }
+
+  /* Main content */
+  .container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 40px 24px 80px;
+  }
+
+  /* Sections */
+  section { margin-bottom: 56px; }
+
+  h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 28px;
+    font-weight: 600;
+    color: var(--amimi-dark);
+    margin-bottom: 24px;
+    padding-bottom: 12px;
+    border-bottom: 2px solid var(--amimi-accent);
+  }
+  h2 .num {
+    color: var(--amimi-accent);
+    font-weight: 400;
+    margin-right: 8px;
+  }
+
+  h3 {
+    font-size: 18px;
+    font-weight: 600;
+    color: var(--amimi-rose);
+    margin: 32px 0 12px;
+  }
+
+  h4 {
+    font-size: 16px;
+    font-weight: 600;
+    color: var(--text-primary);
+    margin: 24px 0 8px;
+  }
+
+  p { margin-bottom: 14px; color: var(--text-secondary); }
+
+  strong { color: var(--text-primary); font-weight: 600; }
+
+  /* Cards */
+  .card {
+    background: white;
+    border-radius: 12px;
+    padding: 24px 28px;
+    margin-bottom: 16px;
+    box-shadow: var(--card-shadow);
+    border: 1px solid var(--border);
+  }
+
+  .stat-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 16px;
+    margin: 20px 0;
+  }
+  .stat-card {
+    background: white;
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: var(--card-shadow);
+    border: 1px solid var(--border);
+    text-align: center;
+  }
+  .stat-card .number {
+    font-family: 'Playfair Display', serif;
+    font-size: 28px;
+    font-weight: 600;
+    color: var(--amimi-accent);
+    display: block;
+  }
+  .stat-card .label {
+    font-size: 13px;
+    color: var(--text-muted);
+    margin-top: 4px;
+    display: block;
+  }
+
+  /* Tables */
+  .table-wrap {
+    overflow-x: auto;
+    margin: 20px 0;
+    border-radius: 10px;
+    box-shadow: var(--card-shadow);
+    border: 1px solid var(--border);
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    font-size: 14px;
+  }
+  thead th {
+    background: var(--amimi-dark);
+    color: white;
+    padding: 12px 16px;
+    text-align: left;
+    font-weight: 500;
+    font-size: 13px;
+    letter-spacing: 0.3px;
+  }
+  tbody td {
+    padding: 12px 16px;
+    border-bottom: 1px solid #f0ebe5;
+    color: var(--text-secondary);
+    vertical-align: top;
+  }
+  tbody tr:nth-child(even) { background: var(--amimi-light); }
+  tbody tr:hover { background: #f3ede5; }
+
+  /* Lists */
+  ul, ol {
+    margin: 12px 0 16px 24px;
+    color: var(--text-secondary);
+  }
+  li { margin-bottom: 6px; }
+
+  /* Brand cards */
+  .brand-card {
+    background: white;
+    border-radius: 10px;
+    padding: 20px 24px;
+    margin-bottom: 12px;
+    box-shadow: var(--card-shadow);
+    border-left: 4px solid var(--amimi-accent);
+    border-right: 1px solid var(--border);
+    border-top: 1px solid var(--border);
+    border-bottom: 1px solid var(--border);
+  }
+  .brand-card h4 {
+    margin: 0 0 8px;
+    font-size: 16px;
+    color: var(--amimi-dark);
+  }
+  .brand-card .meta {
+    font-size: 13px;
+    color: var(--text-muted);
+    margin-bottom: 6px;
+  }
+  .brand-card .meta a {
+    color: var(--amimi-rose);
+    text-decoration: none;
+  }
+  .brand-card .meta a:hover { text-decoration: underline; }
+  .brand-card p { font-size: 14px; margin-bottom: 6px; }
+  .brand-tag {
+    display: inline-block;
+    padding: 2px 10px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 500;
+    margin-right: 6px;
+    margin-top: 6px;
+  }
+  .tag-alto { background: #e8f5e9; color: #2e7d32; }
+  .tag-medio { background: #fff3e0; color: #e65100; }
+  .tag-luxury { background: #f3e5f5; color: #7b1fa2; }
+  .tag-accessibile { background: #e3f2fd; color: #1565c0; }
+
+  /* Highlight box */
+  .highlight {
+    background: linear-gradient(135deg, #FFF8F0 0%, #FFF3E6 100%);
+    border-left: 4px solid var(--amimi-accent);
+    border-radius: 0 10px 10px 0;
+    padding: 20px 24px;
+    margin: 24px 0;
+  }
+  .highlight p { color: var(--text-primary); margin-bottom: 8px; }
+  .highlight p:last-child { margin-bottom: 0; }
+
+  .gap-card {
+    background: white;
+    border-radius: 10px;
+    padding: 20px 24px;
+    margin-bottom: 12px;
+    box-shadow: var(--card-shadow);
+    border: 1px solid var(--border);
+    position: relative;
+    padding-left: 48px;
+  }
+  .gap-card::before {
+    content: attr(data-num);
+    position: absolute;
+    left: 16px;
+    top: 20px;
+    width: 24px;
+    height: 24px;
+    background: var(--amimi-accent);
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 13px;
+    font-weight: 600;
+  }
+
+  /* Category labels */
+  .cat-label {
+    display: inline-block;
+    background: var(--amimi-rose);
+    color: white;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    padding: 4px 14px;
+    border-radius: 20px;
+    margin-bottom: 16px;
+  }
+
+  /* Tier cards */
+  .tier-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 16px;
+    margin: 20px 0;
+  }
+  .tier-card {
+    background: white;
+    border-radius: 12px;
+    padding: 24px;
+    box-shadow: var(--card-shadow);
+    border: 1px solid var(--border);
+    text-align: center;
+  }
+  .tier-card .tier-name {
+    font-family: 'Playfair Display', serif;
+    font-size: 20px;
+    color: var(--amimi-dark);
+    margin-bottom: 4px;
+  }
+  .tier-card .tier-price {
+    font-size: 22px;
+    font-weight: 700;
+    color: var(--amimi-accent);
+    margin-bottom: 12px;
+  }
+  .tier-card p {
+    font-size: 14px;
+    text-align: left;
+  }
+
+  /* Footer */
+  .footer {
+    text-align: center;
+    padding: 40px;
+    border-top: 1px solid var(--border);
+    margin-top: 40px;
+  }
+  .footer p {
+    font-size: 13px;
+    color: var(--text-muted);
+  }
+
+  .sources {
+    font-size: 13px;
+    color: var(--text-muted);
+  }
+  .sources a {
+    color: var(--amimi-rose);
+    text-decoration: none;
+    word-break: break-all;
+  }
+  .sources a:hover { text-decoration: underline; }
+
+  @media (max-width: 600px) {
+    .hero { padding: 48px 20px 40px; }
+    .toc { padding: 14px 16px; }
+    .container { padding: 24px 16px 60px; }
+    h2 { font-size: 24px; }
+    .stat-grid { grid-template-columns: repeat(2, 1fr); }
+    .tier-grid { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+
+<div class="hero">
+  <div class="hero-label">Amim&igrave; Milano S.r.l.</div>
+  <h1>Bomboniere Personalizzate in Italia: Analisi del Mercato della Customizzazione</h1>
+  <p class="hero-sub">Ricerca strategica &mdash; Marzo 2026</p>
+</div>
+
+<nav class="toc">
+  <div class="toc-inner">
+    <a href="#s1">Panoramica</a>
+    <a href="#s2">Trend</a>
+    <a href="#s3">Servizi</a>
+    <a href="#s4">35+ Brand</a>
+    <a href="#s5">Gap Analysis</a>
+    <a href="#s6">Posizionamento</a>
+    <a href="#s7">Conclusioni</a>
+  </div>
+</nav>
+
+<div class="container">
+
+<!-- SECTION 1 -->
+<section id="s1">
+  <h2><span class="num">1.</span> Panoramica del Mercato</h2>
+
+  <h3>Dimensioni e struttura del settore</h3>
+  <p>Il mercato italiano delle bomboniere &egrave; un settore maturo e consolidato, con radici profonde nella cultura delle celebrazioni italiane.</p>
+
+  <div class="stat-grid">
+    <div class="stat-card"><span class="number">&euro;800M</span><span class="label">Fatturato annuo</span></div>
+    <div class="stat-card"><span class="number">700</span><span class="label">PMI produttrici</span></div>
+    <div class="stat-card"><span class="number">6.000</span><span class="label">Punti vendita specializzati</span></div>
+    <div class="stat-card"><span class="number">30.000+</span><span class="label">Lavoratori</span></div>
+    <div class="stat-card"><span class="number">25%</span><span class="label">Export</span></div>
+    <div class="stat-card"><span class="number">200+</span><span class="label">Distributori nazionali</span></div>
+  </div>
+
+  <h3>Contesto dei matrimoni in Italia</h3>
+
+  <div class="stat-grid">
+    <div class="stat-card"><span class="number">173.272</span><span class="label">Matrimoni 2024 (&minus;5,9%)</span></div>
+    <div class="stat-card"><span class="number">&euro;23.781</span><span class="label">Costo medio matrimonio</span></div>
+    <div class="stat-card"><span class="number">2&ndash;3%</span><span class="label">Budget bomboniere</span></div>
+    <div class="stat-card"><span class="number">&euro;5&ndash;10</span><span class="label">Spesa media per pezzo</span></div>
+  </div>
+
+  <p>Per un matrimonio medio con 100 invitati, la spesa per le bomboniere si aggira tra <strong>&euro;500 e &euro;1.500</strong>, con punte di &euro;2.000+ per opzioni premium.</p>
+
+  <h3>Poli produttivi regionali</h3>
+  <ul>
+    <li><strong>Toscana</strong> (Firenze, Arezzo, Siena, Prato, Pisa): argenteria, cristallo, vetro, porcellana, ceramica &mdash; polo leader</li>
+    <li><strong>Campania:</strong> ceramica, vetro, cristallo, accessori in tessuto</li>
+    <li><strong>Veneto:</strong> ceramica e vetro artistico di Murano</li>
+    <li><strong>Lombardia:</strong> tessuti (tulle, pizzo, veli)</li>
+    <li><strong>Abruzzo:</strong> confetteria (Sulmona)</li>
+  </ul>
+</section>
+
+<!-- SECTION 2 -->
+<section id="s2">
+  <h2><span class="num">2.</span> Trend della Personalizzazione</h2>
+
+  <div class="highlight">
+    <p><strong>La personalizzazione &egrave; il trend dominante nel mercato delle bomboniere 2024&ndash;2026.</strong> Non &egrave; un fenomeno passeggero &mdash; &egrave; un cambiamento strutturale.</p>
+  </div>
+
+  <h3>Cosa sta guidando questa tendenza</h3>
+  <ol>
+    <li><strong>Identit&agrave; della coppia:</strong> I matrimoni moderni sono sempre pi&ugrave; un&rsquo;espressione della personalit&agrave; degli sposi. Le bomboniere generiche non bastano pi&ugrave;.</li>
+    <li><strong>Social media e Instagram:</strong> Le bomboniere devono essere &ldquo;instagrammabili&rdquo; e coerenti con l&rsquo;estetica complessiva.</li>
+    <li><strong>Rifiuto del superfluo:</strong> Le coppie scelgono oggetti utili, significativi o commestibili.</li>
+    <li><strong>Coordinamento totale (Wedding Stationery):</strong> Cresce la domanda di un coordinato grafico completo.</li>
+    <li><strong>Sostenibilit&agrave;:</strong> Materiali eco-friendly, packaging riciclato, bomboniere solidali.</li>
+    <li><strong>Esperienze:</strong> Il 76% delle coppie americane preferisce regalare esperienze &mdash; un trend in arrivo anche in Italia.</li>
+  </ol>
+
+  <h3>Evoluzione della personalizzazione: da prodotto a servizio</h3>
+
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>Fase</th><th>Cosa si personalizza</th><th>Esempio</th></tr></thead>
+      <tbody>
+        <tr><td><strong>Base</strong></td><td>Nome e data sulla bomboniera</td><td>Etichetta personalizzata su un portachiavi standard</td></tr>
+        <tr><td><strong>Intermedia</strong></td><td>Scelta di colori, materiali, forma</td><td>Scegli il colore del sacchetto, tipo di confetti, nastro</td></tr>
+        <tr><td><strong>Avanzata</strong></td><td>Grafica e design personalizzato</td><td>Un illustratore crea un&rsquo;immagine su misura</td></tr>
+        <tr><td><strong>Full-service</strong></td><td>Progettazione completa da zero</td><td>Un designer crea un concept originale</td></tr>
+        <tr><td><strong>Experience</strong></td><td>Co-creazione con l&rsquo;artigiano</td><td>Workshop dove gli sposi partecipano alla creazione</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <p>La grande opportunit&agrave; sta nelle fasi &ldquo;Avanzata&rdquo; e &ldquo;Full-service&rdquo;, dove il valore non &egrave; nel prodotto ma nel <strong>servizio di design.</strong></p>
+</section>
+
+<!-- SECTION 3 -->
+<section id="s3">
+  <h2><span class="num">3.</span> Tipologie di Servizi di Personalizzazione</h2>
+
+  <h3>3.1 Personalizzazione di prodotto (pi&ugrave; comune)</h3>
+  <div class="card">
+    <p>Il livello pi&ugrave; basico: scegli un prodotto da catalogo e aggiungi nome, data, o iniziali.</p>
+    <ul>
+      <li>Incisioni laser su legno, plexiglas, pelle</li>
+      <li>Stampa di etichette personalizzate su vasetti, bottiglie</li>
+      <li>Scelta di colori per sacchetti, nastri, confetti</li>
+      <li>Profumi personalizzati o fragranze a scelta</li>
+    </ul>
+    <p class="meta"><strong>Chi lo fa:</strong> La stragrande maggioranza dei negozi di bomboniere (Sindy Bomboniere, Nara Bomboniere, My Bomboniere, ecc.)</p>
+  </div>
+
+  <h3>3.2 Consulenza di design (in crescita)</h3>
+  <div class="card">
+    <p>Un grafico o designer lavora con la coppia per creare un look personalizzato:</p>
+    <ul>
+      <li>Creazione di un logo o monogramma per il matrimonio</li>
+      <li>Design grafico coordinato (partecipazioni + bomboniere + tableau)</li>
+      <li>Scelta guidata dei materiali e dei colori</li>
+      <li>Mockup e prove prima della produzione</li>
+    </ul>
+    <p class="meta"><strong>Chi lo fa:</strong> Olall&agrave;, Sokio Design Studio, Morgana Paper Design, We Love Wedding Stationery, AS Design</p>
+  </div>
+
+  <h3>3.3 Artigianato su misura</h3>
+  <div class="card">
+    <p>L&rsquo;artigiano crea il prodotto fisico da zero in base alle richieste della coppia:</p>
+    <ul>
+      <li>Ceramiche dipinte a mano con design personalizzato</li>
+      <li>Oggetti in vetro di Murano creati su misura</li>
+      <li>Candele artigianali con forme e profumi unici</li>
+      <li>Pelletteria incisa o stampata</li>
+    </ul>
+    <p class="meta"><strong>Chi lo fa:</strong> Ceramica Vietrese, Kam&agrave; Design (Caltagirone), Quoio Firenze, Candele Coccole, Wave Murano Glass</p>
+  </div>
+
+  <h3>3.4 Esperienza e co-creazione</h3>
+  <div class="card">
+    <p>La coppia partecipa attivamente alla creazione:</p>
+    <ul>
+      <li>Workshop di ceramica per creare le proprie bomboniere</li>
+      <li>Kit fai-da-te guidati con materiali e istruzioni</li>
+      <li>Laboratori artigianali aperti alle coppie</li>
+    </ul>
+    <p class="meta">Circa il 34% delle spose dichiara di preferire il fai-da-te, ma l&rsquo;offerta strutturata di workshop &egrave; limitata.</p>
+  </div>
+
+  <h3>3.5 Full-service concept design</h3>
+  <div class="card">
+    <p>Un designer o studio interpreta il tema del matrimonio e crea un concept originale:</p>
+    <ol>
+      <li>Briefing iniziale con la coppia</li>
+      <li>Mood board e proposta creativa</li>
+      <li>Prototipo</li>
+      <li>Produzione in serie artigianale</li>
+      <li>Coordinamento con gli altri elementi del matrimonio</li>
+    </ol>
+    <p class="meta"><strong>Chi lo fa:</strong> I Make 3D, Mercurydesign, Wedding Lab Design, alcuni wedding planner di alto livello</p>
+  </div>
+
+  <h3>3.6 Bomboniere solidali personalizzate</h3>
+  <div class="card">
+    <p>Bomboniere legate a una donazione benefica, comunque personalizzabili:</p>
+    <ul>
+      <li>Oggetti artigianali + certificato di donazione</li>
+      <li>Packaging personalizzato con nomi e data</li>
+      <li>Scelta tra diverse cause/associazioni</li>
+    </ul>
+    <p class="meta"><strong>Chi lo fa:</strong> Save the Children, AIRC, WWF, ANT, AISM, Lega del Filo d&rsquo;Oro</p>
+  </div>
+</section>
+
+<!-- SECTION 4 -->
+<section id="s4">
+  <h2><span class="num">4.</span> Chi lo Fa Bene: 35+ Brand Analizzati</h2>
+
+  <span class="cat-label">A. Artigianato e Prodotto</span>
+
+  <div class="brand-card">
+    <h4>1. Le Bombon</h4>
+    <p class="meta"><a href="https://www.lebombon.it/">lebombon.it</a></p>
+    <p>Bomboniere artigianali in legno, vetro, ceramica. Ogni pezzo personalizzabile con nomi, date, dettagli.</p>
+    <span class="brand-tag tag-medio">Medio-alto</span><span class="brand-tag tag-alto">Made in Italy</span>
+  </div>
+
+  <div class="brand-card">
+    <h4>2. Olall&agrave;</h4>
+    <p class="meta"><a href="https://www.olalla.it/bomboniere-personalizzate/">olalla.it</a></p>
+    <p>Illustrazioni e grafiche su bomboniere, con un grafico professionista dedicato. Uno dei pochi che mette il design grafico al centro.</p>
+    <span class="brand-tag tag-medio">Medio-alto</span><span class="brand-tag tag-alto">Design-centered</span>
+  </div>
+
+  <div class="brand-card">
+    <h4>3. Clo&rsquo;eT</h4>
+    <p class="meta"><a href="https://www.cloet.it/bomboniere-personalizzate/">cloet.it</a></p>
+    <p>Bomboniere uniche e su misura con materiali naturali. Artigianato italiano, cura dei dettagli.</p>
+    <span class="brand-tag tag-medio">Medio-alto</span>
+  </div>
+
+  <div class="brand-card">
+    <h4>4. Creadele</h4>
+    <p class="meta"><a href="https://creadele.it/bomboniere-personalizzate/">creadele.it</a></p>
+    <p>Bomboniere in legno con incisione. Grafiche studiate con possibilit&agrave; di simboli e disegni stilizzati.</p>
+    <span class="brand-tag tag-accessibile">Accessibile</span>
+  </div>
+
+  <div class="brand-card">
+    <h4>5. Bomboniere Coi Fiocchi</h4>
+    <p class="meta"><a href="https://www.bombonierecoifiocchi.it/">bombonierecoifiocchi.it</a></p>
+    <p>Artigianato da 25+ anni. Tutto personalizzabile: colori, nastri, confetti, scatole.</p>
+    <span class="brand-tag tag-medio">Medio</span>
+  </div>
+
+  <div class="brand-card">
+    <h4>6. ReLegno Srl</h4>
+    <p class="meta"><a href="https://relegno.it/cassette-in-legno-per-bomboniere/">relegno.it</a></p>
+    <p>Cassette e packaging in legno su misura, Made in Italy premium.</p>
+    <span class="brand-tag tag-medio">Medio</span>
+  </div>
+
+  <div class="brand-card">
+    <h4>7. Nara Bomboniere</h4>
+    <p class="meta"><a href="https://www.narabomboniere.it/">narabomboniere.it</a></p>
+    <p>Taglio laser e sublimazione su legno e plexiglas. Pi&ugrave; tecnologico che artigianale.</p>
+    <span class="brand-tag tag-accessibile">Accessibile-medio</span>
+  </div>
+
+  <div class="brand-card">
+    <h4>8. Il Fiore Bomboniere</h4>
+    <p class="meta"><a href="https://www.ilfiore-bombonierecorredini.it/">ilfiore-bombonierecorredini.it</a></p>
+    <p>Tessuti, candele fatte a mano, selezione curata di materiali Made in Italy. 25+ anni di tradizione.</p>
+    <span class="brand-tag tag-medio">Medio-alto</span>
+  </div>
+
+  <div class="brand-card">
+    <h4>9. Parole di Tessuto</h4>
+    <p class="meta"><a href="https://paroleditessuto.it/bomboniere/">paroleditessuto.it</a></p>
+    <p>Sacchetti in cotone/lino con nastro personalizzato. Nuovi tessuti proposti ogni stagione.</p>
+    <span class="brand-tag tag-accessibile">Accessibile</span>
+  </div>
+
+  <div class="brand-card">
+    <h4>10. Un Chicco da Solo che Fa</h4>
+    <p class="meta"><a href="https://unchiccodasolochefa.it/bomboniere-fatte-a-mano/">unchiccodasolochefa.it</a></p>
+    <p>Bomboniere fatte a mano per tutte le occasioni, da oltre 10 anni.</p>
+    <span class="brand-tag tag-medio">Medio</span><span class="brand-tag tag-alto">Alto livello</span>
+  </div>
+
+  <span class="cat-label">B. Ceramica Artistica</span>
+
+  <div class="brand-card">
+    <h4>11. Ceramica Vietrese</h4>
+    <p class="meta"><a href="https://www.ceramicavietrese.it/prodotti/bomboniere/">ceramicavietrese.it</a></p>
+    <p>Ceramiche dipinte a mano secondo l&rsquo;antica arte di Vietri. Realizzazioni custom su richiesta.</p>
+    <span class="brand-tag tag-luxury">Medio-alto / Luxury</span>
+  </div>
+
+  <div class="brand-card">
+    <h4>12. Ceramiche Cabibbo (Caltagirone)</h4>
+    <p class="meta"><a href="https://www.ceramichecabibbo.it/23-bomboniere-matrimonio-in-ceramica-di-caltagirone">ceramichecabibbo.it</a></p>
+    <p>Ceramiche di Caltagirone fatte a mano, ogni pezzo unico. Personalizzazione con iniziali, date, dediche.</p>
+    <span class="brand-tag tag-medio">Medio-alto</span>
+  </div>
+
+  <div class="brand-card">
+    <h4>13. Kam&agrave; Design (Caltagirone)</h4>
+    <p class="meta"><a href="https://www.kamadesign.it/">kamadesign.it</a></p>
+    <p>Ceramiche artistiche rivisitate in chiave moderna. Fondato nel 2019, tradizione con stile contemporaneo.</p>
+    <span class="brand-tag tag-medio">Medio-alto</span>
+  </div>
+
+  <div class="brand-card">
+    <h4>14. Mari Ceramiche (Deruta)</h4>
+    <p class="meta"><a href="https://shop.marideruta.com/it/25-bomboniere">marideruta.com</a></p>
+    <p>Ceramiche artistiche di Deruta, dipinte a mano, personalizzabili su richiesta.</p>
+    <span class="brand-tag tag-medio">Medio-alto</span>
+  </div>
+
+  <div class="brand-card">
+    <h4>15. Artemika (Vietri)</h4>
+    <p class="meta"><a href="https://artemikaceramica.it/">artemikaceramica.it</a></p>
+    <p>Ceramiche di Vietri con design contemporaneo. Laboratorio familiare, fusione tradizione e innovazione.</p>
+    <span class="brand-tag tag-medio">Medio-alto</span>
+  </div>
+
+  <span class="cat-label">C. Vetro di Murano</span>
+
+  <div class="brand-card">
+    <h4>16. Your Murano</h4>
+    <p class="meta"><a href="https://www.yourmurano.com/en/favours-wedding-glass-gifts">yourmurano.com</a></p>
+    <p>Vetro di Murano certificato. Pezzi personalizzabili con monogramma.</p>
+    <span class="brand-tag tag-luxury">Luxury (&euro;15&ndash;50+/pezzo)</span>
+  </div>
+
+  <div class="brand-card">
+    <h4>17. Wave Murano Glass</h4>
+    <p class="meta"><a href="https://wavemuranoglass.com/en/favors-in-murano-glass-an-easy-way-to-be-remembered/">wavemuranoglass.com</a></p>
+    <p>Vetro soffiato a mano dai maestri vetrai. Pezzi unici.</p>
+    <span class="brand-tag tag-luxury">Luxury</span>
+  </div>
+
+  <div class="brand-card">
+    <h4>18. VDA Borella</h4>
+    <p class="meta"><a href="https://vdaborella.com/en/categoria-prodotto/murano-favors/">vdaborella.com</a></p>
+    <p>Vetro di Murano combinato con composizioni floreali e rose stabilizzate.</p>
+    <span class="brand-tag tag-luxury">Luxury</span>
+  </div>
+
+  <span class="cat-label">D. Gastronomico e Sensoriale</span>
+
+  <div class="brand-card">
+    <h4>19. Wedding Lab Design</h4>
+    <p class="meta"><a href="https://www.weddinglabdesign.com/bomboniere.asp?idsc=46">weddinglabdesign.com</a></p>
+    <p>Bomboniere gastronomiche (miele, confetture, olio, cioccolato) con etichette e packaging personalizzati.</p>
+    <span class="brand-tag tag-medio">Medio</span>
+  </div>
+
+  <div class="brand-card">
+    <h4>20. L&rsquo;Angolo Creativo</h4>
+    <p class="meta"><a href="https://www.angolo-creativo.it/en/">angolo-creativo.it</a></p>
+    <p>Bomboniere enogastronomiche artigianali: liquori, miele, confetture.</p>
+    <span class="brand-tag tag-medio">Medio</span>
+  </div>
+
+  <div class="brand-card">
+    <h4>21. Mielarium</h4>
+    <p class="meta"><a href="https://mielarium.com/bomboniere-personalizzabili-miele/">mielarium.com</a></p>
+    <p>Vasetti di miele personalizzabili con nomi e data.</p>
+    <span class="brand-tag tag-accessibile">Accessibile</span>
+  </div>
+
+  <div class="brand-card">
+    <h4>22. Just Tuscany</h4>
+    <p class="meta"><a href="https://www.justtuscany.com/">justtuscany.com</a></p>
+    <p>Candele naturali senza paraffina in ceramica versiliese e vetro, con fiori secchi.</p>
+    <span class="brand-tag tag-medio">Medio-alto</span>
+  </div>
+
+  <div class="brand-card">
+    <h4>23. Candele Coccole (Milano)</h4>
+    <p class="meta"><a href="https://candelecoccole.it/">candelecoccole.it</a></p>
+    <p>Candele artigianali profumate a Milano e Sanremo. Forme artistiche. Basato a Milano, come Amimi.</p>
+    <span class="brand-tag tag-medio">Medio-alto</span>
+  </div>
+
+  <div class="brand-card">
+    <h4>24. BY IANA Bomboniere</h4>
+    <p class="meta"><a href="https://byianabomboniere.com/">byianabomboniere.com</a></p>
+    <p>Profumatori ambiente botanici artigianali, completamente personalizzabili.</p>
+    <span class="brand-tag tag-medio">Medio-alto</span>
+  </div>
+
+  <div class="brand-card">
+    <h4>25. Toledo72</h4>
+    <p class="meta"><a href="https://toledo72.it/pages/bomboniera-candela">toledo72.it</a></p>
+    <p>Candele Made in Italy artigianali con fragranze luxury.</p>
+    <span class="brand-tag tag-medio">Medio-alto</span>
+  </div>
+
+  <span class="cat-label">E. Design Studio e Full-Service</span>
+
+  <div class="brand-card">
+    <h4>26. I Make 3D</h4>
+    <p class="meta"><a href="https://www.matrimonio.com/bomboniere/i-make-3d--e397655">matrimonio.com</a></p>
+    <p>Bomboniere create da zero con design esclusivo. Miniature della coppia, portachiavi, scatole incise. Vero &ldquo;design studio&rdquo; per bomboniere.</p>
+    <span class="brand-tag tag-luxury">Medio-alto / Luxury</span><span class="brand-tag tag-alto">Molto alto</span>
+  </div>
+
+  <div class="brand-card">
+    <h4>27. Mercurydesign</h4>
+    <p class="meta"><a href="https://www.matrimonio.com/bomboniere/mercurydesign--e192934">matrimonio.com</a></p>
+    <p>Laboratorio artistico. Consulenza completa per progettare bomboniere e partecipazioni da zero.</p>
+    <span class="brand-tag tag-medio">Medio-alto</span><span class="brand-tag tag-alto">Molto alto</span>
+  </div>
+
+  <div class="brand-card">
+    <h4>28. Sokio Design Studio</h4>
+    <p class="meta"><a href="https://www.matrimonio.com/partecipazioni-nozze/sokio-design-studio--e150849">matrimonio.com</a></p>
+    <p>Suite grafica completa: partecipazioni, bomboniere, photo booth. Consulenza stilistica.</p>
+    <span class="brand-tag tag-medio">Medio-alto</span>
+  </div>
+
+  <div class="brand-card">
+    <h4>29. Saraelan Illustration</h4>
+    <p class="meta"><a href="https://www.saraelanillustration.com/stampe-bomboniere/">saraelanillustration.com</a></p>
+    <p>Stampe illustrate come bomboniera. Disegni personalizzati stampati su carta di alta qualit&agrave;. Il costo &egrave; nell&rsquo;illustrazione, poi la stampa &egrave; scalabile.</p>
+    <span class="brand-tag tag-medio">Medio-alto</span><span class="brand-tag tag-alto">Molto alto</span>
+  </div>
+
+  <div class="brand-card">
+    <h4>30. Lisa Ciccone Illustration</h4>
+    <p class="meta"><a href="https://www.lisaciccone.com/it/servizi/occasioni-speciali/">lisaciccone.com</a></p>
+    <p>&ldquo;Smart favors&rdquo; &mdash; bomboniere illustrate con cura artigianale. Sia coordinati pre-fatti che illustrazioni completamente personalizzate.</p>
+    <span class="brand-tag tag-medio">Medio-alto</span>
+  </div>
+
+  <span class="cat-label">F. Pelle e Pelletteria</span>
+
+  <div class="brand-card" style="border-left-color: var(--amimi-rose);">
+    <h4>31. Quoio Firenze</h4>
+    <p class="meta"><a href="https://www.quoio.it/">quoio.it</a></p>
+    <p>Portachiavi, segnalibri e accessori in vera pelle toscana, personalizzabili con iniziali, nomi, coordinate geografiche. <strong>Esempio diretto di pelletteria artigianale fiorentina come bomboniera.</strong></p>
+    <span class="brand-tag tag-medio">Medio</span>
+  </div>
+
+  <div class="brand-card" style="border-left-color: var(--amimi-rose);">
+    <h4>32. Bomboniere La Rosa</h4>
+    <p class="meta"><a href="https://www.bombonierelarosa.it/bomboniere-personalizzate-portachiavi-in-pelle-con-incisione.html">bombonierelarosa.it</a></p>
+    <p>Portachiavi in pelle con incisione personalizzata.</p>
+    <span class="brand-tag tag-accessibile">Accessibile</span>
+  </div>
+
+  <span class="cat-label">G. Brand Internazionali</span>
+
+  <div class="brand-card">
+    <h4>33. Over The Moon (USA)</h4>
+    <p class="meta"><a href="https://overthemoon.com/">overthemoon.com</a></p>
+    <p>Piattaforma editoriale + e-commerce che cura bundle di bomboniere luxury con crest bespoke. Modello di &ldquo;curation as a service&rdquo;.</p>
+    <span class="brand-tag tag-luxury">Luxury</span>
+  </div>
+
+  <div class="brand-card">
+    <h4>34. Italy Gifts Direct</h4>
+    <p class="meta"><a href="https://www.italygiftsdirect.com/wedding-favours.php">italygiftsdirect.com</a></p>
+    <p>Sourcing di bomboniere artigianali italiane per coppie che si sposano in Italia e all&rsquo;estero. Custom labels, tags, ribbons.</p>
+    <span class="brand-tag tag-luxury">Medio-alto / Luxury</span>
+  </div>
+
+  <div class="brand-card">
+    <h4>35. That&rsquo;s Arte</h4>
+    <p class="meta"><a href="https://www.thatsarte.com/italian-gifts/gifts-and-favors.html">thatsarte.com</a></p>
+    <p>Ceramica italiana fatta a mano con personalizzazione gratuita. Ponte tra artigianato italiano e mercato internazionale.</p>
+    <span class="brand-tag tag-medio">Medio-alto</span>
+  </div>
+
+  <div class="brand-card">
+    <h4>36. Exclusive Italy Weddings</h4>
+    <p class="meta"><a href="https://www.exclusiveitalyweddings.com/italian-wedding-favors">exclusiveitalyweddings.com</a></p>
+    <p>Wedding planner luxury che include il sourcing di bomboniere artigianali italiane nel servizio completo.</p>
+    <span class="brand-tag tag-luxury">Luxury</span>
+  </div>
+
+  <span class="cat-label">H. Eco-Sostenibili e Solidali</span>
+
+  <div class="brand-card">
+    <h4>37. Eco-Card (Bologna)</h4>
+    <p class="meta"><a href="https://www.eco-card.it/prodotti-carta-piantabile/bomboniere-segnaposti-e-menu-carta-semi-piantabile/">eco-card.it</a></p>
+    <p>Bomboniere in carta piantabile 100% biodegradabile. Segnaposto, menu e tag personalizzati.</p>
+    <span class="brand-tag tag-accessibile">Accessibile</span>
+  </div>
+
+  <div class="brand-card">
+    <h4>38. GRIN Eco Gadget</h4>
+    <p class="meta"><a href="https://www.grin-eco-gadget.it/it/servizi-eco-merchandising-bomboniere-personalizzate.html">grin-eco-gadget.it</a></p>
+    <p>Bomboniere ecologiche personalizzabili con packaging naturale e biodegradabile.</p>
+    <span class="brand-tag tag-accessibile">Accessibile</span>
+  </div>
+
+  <div class="brand-card">
+    <h4>39. Parallelo Lab</h4>
+    <p class="meta"><a href="https://parallelolab.com/collections/bomboniere-partecipazioni-artigianali">parallelolab.com</a></p>
+    <p>Bomboniere artigianali sostenibili prodotte in laboratorio di inclusione sociale. Artigianato + sostenibilit&agrave; + impatto sociale.</p>
+    <span class="brand-tag tag-medio">Medio</span>
+  </div>
+</section>
+
+<!-- SECTION 5 -->
+<section id="s5">
+  <h2><span class="num">5.</span> Gap Analysis</h2>
+
+  <h3>Dove il mercato &egrave; SATURO</h3>
+  <ol>
+    <li><strong>Bomboniere da catalogo con nome e data:</strong> Migliaia di negozi online vendono bomboniere standard con personalizzazione basica. Margini bassi, competizione sul prezzo.</li>
+    <li><strong>Ceramica tradizionale:</strong> Vietri, Caltagirone, Deruta &mdash; brand consolidati con decenni di storia.</li>
+    <li><strong>Bomboniere gastronomiche:</strong> In forte crescita ma sempre pi&ugrave; commoditizzate.</li>
+    <li><strong>Bomboniere solidali:</strong> Segmento ben presidiato da grandi organizzazioni.</li>
+  </ol>
+
+  <h3>Dove ci sono GAP evidenti</h3>
+
+  <div class="gap-card" data-num="1">
+    <h4>&ldquo;Design Studio&rdquo; multi-materiale per bomboniere</h4>
+    <p>Pochissimi operatori offrono un vero servizio di design dove il designer interpreta il tema del matrimonio e lo traduce in un oggetto originale. I Make 3D e Mercurydesign ci si avvicinano, ma sono piccoli e poco visibili.</p>
+  </div>
+
+  <div class="gap-card" data-num="2">
+    <h4>Bomboniere in pelle/tessuto di design</h4>
+    <p>Il segmento della pelletteria artigianale come bomboniera &egrave; <strong>quasi vuoto a livello di brand.</strong> Quoio Firenze vende portachiavi personalizzabili, ma non offre un servizio di design. <strong>Nessuno</strong> offre bomboniere in pelle con un posizionamento di brand moda artigianale Made in Italy.</p>
+  </div>
+
+  <div class="gap-card" data-num="3">
+    <h4>Cross-material design service</h4>
+    <p>Nessun brand si posiziona come &ldquo;studio di design&rdquo; capace di progettare bomboniere in diversi materiali. Ogni artigiano lavora nel proprio materiale senza offrire flessibilit&agrave; trasversale.</p>
+  </div>
+
+  <div class="gap-card" data-num="4">
+    <h4>Il ponte tra &ldquo;wedding stationery&rdquo; e &ldquo;bomboniera fisica&rdquo;</h4>
+    <p>Gli studi di stationery progettano la parte grafica. I produttori creano gli oggetti. Raramente i due mondi si parlano in modo integrato.</p>
+  </div>
+
+  <div class="gap-card" data-num="5">
+    <h4>Bomboniere per destination wedding in Italia</h4>
+    <p>I servizi esistenti usano prodotti generici &ldquo;tipici italiani.&rdquo; Manca artigianato contemporaneo Made in Italy con personalizzazione strutturata per questo segmento premium.</p>
+  </div>
+
+  <div class="gap-card" data-num="6">
+    <h4>Brand con identit&agrave; forte nel segmento bomboniere</h4>
+    <p>La maggior parte dei produttori sono &ldquo;anonimi&rdquo;. Mancano brand con un&rsquo;estetica riconoscibile, una storia, una community.</p>
+  </div>
+</section>
+
+<!-- SECTION 6 -->
+<section id="s6">
+  <h2><span class="num">6.</span> Posizionamento Amimi</h2>
+
+  <h3>Cosa ha Amimi</h3>
+  <ul>
+    <li>Competenza artigianale reale in pelle E tessuto</li>
+    <li>Brand con estetica definita: italiano, minimal, fatto a mano, alta qualit&agrave;</li>
+    <li>Posizionamento Made in Italy artigianale (il vero differenziatore)</li>
+    <li>Base a Milano (capitale del design e della moda)</li>
+    <li>Flessibilit&agrave;: non vincolata a un singolo materiale</li>
+  </ul>
+
+  <div class="highlight">
+    <p><strong>La grande opportunit&agrave;: &ldquo;Atelier di Bomboniere su Misura&rdquo;</strong></p>
+    <p>Il posizionamento pi&ugrave; promettente non &egrave; &ldquo;vendiamo bomboniere&rdquo; ma <strong>&ldquo;progettiamo la vostra bomboniera.&rdquo;</strong></p>
+  </div>
+
+  <p>Il processo:</p>
+  <ol>
+    <li><strong>Consultazione iniziale:</strong> La coppia racconta il proprio matrimonio. Amimi ascolta e propone un concept.</li>
+    <li><strong>Design originale:</strong> Amimi traduce il concept in un oggetto completamente originale.</li>
+    <li><strong>Prototipo:</strong> La coppia riceve un campione, approva o chiede modifiche.</li>
+    <li><strong>Produzione artigianale:</strong> Serie limitata, fatta a mano.</li>
+    <li><strong>Packaging coordinato:</strong> Parte del design, coordinato con la wedding stationery.</li>
+  </ol>
+
+  <h3>Perch&eacute; questo posizionamento funziona</h3>
+  <ul>
+    <li><strong>Nessun competitor diretto:</strong> Nessun brand di moda/accessori artigianali offre questo servizio nel segmento bomboniere</li>
+    <li><strong>Coerente con il DNA di Amimi:</strong> Estensione naturale delle competenze gi&agrave; presenti</li>
+    <li><strong>Margini alti:</strong> Il valore &egrave; nel servizio di design, non nel costo dei materiali</li>
+    <li><strong>Scalabilit&agrave;:</strong> Si parte con pochi matrimoni l&rsquo;anno per testare</li>
+    <li><strong>Effetto halo:</strong> 100 invitati = 100 persone che toccano con mano un prodotto Amimi</li>
+    <li><strong>Entry point:</strong> Le bomboniere possono portare a collaborazioni pi&ugrave; ampie (borse per damigelle, clutch per la sposa)</li>
+  </ul>
+
+  <h3>Offerta concreta</h3>
+
+  <div class="tier-grid">
+    <div class="tier-card">
+      <div class="tier-name">Amimi Signature</div>
+      <div class="tier-price">&euro;8&ndash;15/pezzo</div>
+      <p>Min. 50 pezzi. Collezione pre-progettata con personalizzazione di colori, iniziali, packaging.</p>
+    </div>
+    <div class="tier-card">
+      <div class="tier-name">Amimi Custom</div>
+      <div class="tier-price">&euro;15&ndash;25/pezzo</div>
+      <p>Min. 30 pezzi. Design adattato al tema del matrimonio, scelta materiale, incisione, packaging coordinato + sessione di consulenza.</p>
+    </div>
+    <div class="tier-card">
+      <div class="tier-name">Amimi Atelier</div>
+      <div class="tier-price">&euro;25&ndash;50+/pezzo</div>
+      <p>Min. 20 pezzi + fee di design (&euro;300&ndash;500). Progettazione da zero: briefing, mood board, concept, prototipo, produzione.</p>
+    </div>
+  </div>
+
+  <h3>Rischi e considerazioni</h3>
+  <ul>
+    <li><strong>Volume vs. artigianato:</strong> Ordini di 50&ndash;100 pezzi richiedono pianificazione. Lead time minimo 8&ndash;12 settimane.</li>
+    <li><strong>Stagionalit&agrave;:</strong> Concentrazione maggio&ndash;settembre. Battesimi, comunioni e lauree possono bilanciare.</li>
+    <li><strong>Comunicazione:</strong> Sito web, Instagram e portali come Matrimonio.com sono essenziali.</li>
+    <li><strong>Prezzo:</strong> Il target deve capire che paga un servizio di design + artigianato.</li>
+  </ul>
+</section>
+
+<!-- SECTION 7 -->
+<section id="s7">
+  <h2><span class="num">7.</span> Conclusioni</h2>
+
+  <div class="highlight">
+    <p>Il mercato delle bomboniere personalizzate vale centinaia di milioni di euro ed &egrave; in piena evoluzione. Tuttavia, il segmento del &ldquo;design studio&rdquo; per bomboniere &egrave; ancora <strong>quasi completamente vuoto</strong> &mdash; soprattutto per brand con identit&agrave; forte, competenze multi-materiale, e posizionamento Made in Italy artigianale contemporaneo.</p>
+  </div>
+
+  <p>Amimi ha tutte le carte in regola per occupare questo spazio: le competenze, il brand, la base a Milano, e la flessibilit&agrave; materiale. La chiave &egrave; posizionarsi come <strong>atelier di design che crea bomboniere su misura</strong> &mdash; vendendo il processo creativo tanto quanto il prodotto finale.</p>
+
+  <p>Questo posizionamento &egrave;:</p>
+  <ul>
+    <li><strong>Unico</strong> nel panorama attuale</li>
+    <li><strong>Coerente</strong> con il DNA del brand</li>
+    <li><strong>Ad alto margine</strong> per la componente di servizio</li>
+    <li><strong>Scalabile</strong> partendo da pochi matrimoni/anno</li>
+    <li><strong>Strategico</strong> come porta d&rsquo;ingresso nel mercato wedding</li>
+  </ul>
+</section>
+
+<!-- Sources -->
+<section>
+  <h2>Fonti</h2>
+  <div class="sources">
+    <ul>
+      <li><a href="https://www.istat.it/comunicato-stampa/matrimoni-unioni-civili-separazioni-e-divorzi-anno-2024/">ISTAT &mdash; Matrimoni, unioni civili, separazioni e divorzi 2024</a></li>
+      <li><a href="https://www.plimsoll.it/studio-settoriale/commercio-di-bomboniere-">Plimsoll Italia &mdash; Studio settore bomboniere</a></li>
+      <li><a href="https://www.ambienteeuropa.info/articolo.php?id=2422">Ambiente Europa &mdash; Dati e trend nel mondo della bomboniera</a></li>
+      <li><a href="https://www.federconsumatori.it/matrimoni-2024-pronunciare-il-fatidico-si-puo-costare-fino-a-101-15840-e-4-rispetto-al-2023/">Federconsumatori &mdash; Matrimoni 2024</a></li>
+      <li><a href="https://www.matrimonio.com/articoli/budget-di-matrimonio--c3520">Matrimonio.com &mdash; Budget matrimonio</a></li>
+      <li><a href="https://www.espertitalia.it/guida-2024-alle-bomboniere-tendenze-presentazione-e-idee-originali/">Espertitalia &mdash; Guida 2024 bomboniere</a></li>
+      <li><a href="https://wezoree.com/inspiration/wedding-favor-trends-for-2025/">Wezoree &mdash; Wedding Favor Trends 2025</a></li>
+      <li><a href="https://www.accio.com/business/trend-of-wedding-decorations-2026">Accio &mdash; Wedding Decor Trends 2026</a></li>
+    </ul>
+  </div>
+</section>
+
+<div class="footer">
+  <p>Documento preparato per <strong>Amim&igrave; Milano S.r.l.</strong> &mdash; Marzo 2026</p>
+  <p>Ricerca strategica &mdash; Mercato della Customizzazione Bomboniere</p>
+</div>
+
+</div>
+</body>
+</html>
